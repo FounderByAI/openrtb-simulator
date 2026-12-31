@@ -1,6 +1,6 @@
 # OpenRTB Simulator
 
-Change the response time of a bidder and see when its bid stops counting. Run a synthetic auction in English or Russian, inspect the OpenRTB request and individual responses, then replay the same settings against a local mock DSP.
+Change the response time of a bidder and see when its bid stops counting. Run a synthetic auction, inspect the OpenRTB request and individual responses, then replay the same settings against a local mock DSP.
 
 ![Four bidders with a late high bid and a 120 ms deadline](docs/preview.png)
 
@@ -45,4 +45,6 @@ The page keeps settings in memory and uses no analytics, remote assets or browse
 
 Run `node --test test/*.test.cjs` from the project directory. The HTTP tests use an ephemeral loopback port.
 
-[MIT License](LICENSE) · FounderByAI
+[MIT License](LICENSE)
+
+Built by [Evgeny](https://github.com/FounderByAI) · [X](https://x.com/FounderByAI) · [Telegram](https://t.me/FounderByAI)
